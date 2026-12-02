@@ -161,26 +161,31 @@ function startMission(category) {
 function showFeedback(message, category) {
   const feedback = document.getElementById("feedback");
 
-  let result = "";
+  if (!feedback) return;
 
   if (!player.completedMissions.includes(category)) {
     player.xp += 10;
     player.completedMissions.push(category);
+
     savePlayer();
     updateDashboard();
 
-    result = '<p class="xp-earned">+10 XP ได้รับประสบการณ์แล้ว!</p>';
+    feedback.innerHTML = `
+      <h3>MISSION ANALYSIS</h3>
+      <p>${message}</p>
+      <p class="xp-earned">+10 XP ได้รับประสบการณ์แล้ว!</p>
+      <p>ระดับปัจจุบัน: LEVEL ${String(getLevel(player.xp)).padStart(2, "0")}</p>
+      <button class="next-button" onclick="closeMission()">กลับหน้าหลัก</button>
+    `;
   } else {
-    result = '<p class="xp-earned">ภารกิจนี้เคยรับ XP แล้ว</p>';
+    feedback.innerHTML = `
+      <h3>MISSION ANALYSIS</h3>
+      <p>${message}</p>
+      <p class="xp-earned">ภารกิจนี้เคยรับ XP แล้ว ไม่ได้รับ XP เพิ่ม</p>
+      <p>ระดับปัจจุบัน: LEVEL ${String(getLevel(player.xp)).padStart(2, "0")}</p>
+      <button class="next-button" onclick="closeMission()">กลับหน้าหลัก</button>
+    `;
   }
-
-  feedback.innerHTML = `
-    <h3>MISSION ANALYSIS</h3>
-    <p>${message}</p>
-    ${result}
-    <p>ระดับปัจจุบัน: LEVEL ${String(getLevel(player.xp)).padStart(2, "0")}</p>
-    <button class="next-button" onclick="closeMission()">กลับหน้าหลัก</button>
-  `;
 }
 
 function closeMission() {
