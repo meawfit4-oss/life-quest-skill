@@ -8,6 +8,7 @@
   <title>LIFE QUEST</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
   <header class="header">
@@ -17,27 +18,70 @@
 
   <main class="container">
 
+    <!-- WELCOME -->
     <section class="welcome">
       <p class="eyebrow">WELCOME BACK, PLAYER</p>
       <h1>พัฒนาตัวเอง<br>ผ่านประสบการณ์จริง</h1>
       <p>Learn. Think. Grow.</p>
     </section>
 
+    <!-- PLAYER STATUS -->
     <section class="player-card">
       <div>
         <p>PLAYER LEVEL</p>
         <h2>LEVEL 01</h2>
       </div>
+
       <div>
         <p>EXPERIENCE</p>
         <h2>350 XP</h2>
       </div>
+
       <div class="progress">
         <div class="progress-bar"></div>
       </div>
     </section>
 
+    <!-- DAILY QUEST -->
+    <section class="daily-quest">
+
+      <div class="daily-header">
+        <div>
+          <p class="eyebrow">YOUR DAILY CHALLENGE</p>
+          <h2>DAILY QUEST</h2>
+        </div>
+
+        <span class="daily-reward">+10 XP</span>
+      </div>
+
+      <div class="daily-content">
+        <p class="daily-category">MIXED CHALLENGE</p>
+
+        <h3 id="daily-title">
+          Today's Challenge
+        </h3>
+
+        <p id="daily-scenario">
+          เตรียมตัวพบกับสถานการณ์จำลองชีวิตจริงประจำวัน
+        </p>
+
+        <button
+          class="daily-button"
+          onclick="startDailyQuest()">
+          START DAILY QUEST →
+        </button>
+      </div>
+
+      <div class="daily-footer">
+        <span>One challenge every day</span>
+        <span id="daily-status">NOT COMPLETED</span>
+      </div>
+
+    </section>
+
+    <!-- SKILL MISSIONS -->
     <section class="missions">
+
       <h2>CHOOSE YOUR PATH</h2>
 
       <button class="mission" onclick="startMission('psychology')">
@@ -77,8 +121,10 @@
       </button>
 
     </section>
+
   </main>
 
   <script src="script.js"></script>
+
 </body>
 </html>
