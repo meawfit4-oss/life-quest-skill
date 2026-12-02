@@ -6,15 +6,15 @@ const missions = {
     choices: [
       {
         text: "ถามเขาตรง ๆ ว่าเกิดอะไรขึ้น",
-        feedback: "เป็นการแสดงความใส่ใจ แต่ควรถามด้วยน้ำเสียงที่ไม่กดดัน และเปิดโอกาสให้เขาเลือกว่าจะเล่าหรือไม่"
+        feedback: "แสดงความใส่ใจ แต่ควรถามโดยไม่กดดัน และให้เขาเลือกว่าจะเล่าหรือไม่"
       },
       {
         text: "สังเกตพฤติกรรมก่อน แล้วค่อยหาโอกาสพูดคุย",
-        feedback: "เป็นแนวทางที่คำนึงถึงบริบท ช่วยให้คุณไม่ด่วนสรุปจากพฤติกรรมเพียงครั้งเดียว"
+        feedback: "ช่วยให้คุณไม่ด่วนสรุปจากพฤติกรรมเพียงครั้งเดียว และคำนึงถึงบริบท"
       },
       {
         text: "คิดว่าเขาคงไม่อยากคุย จึงไม่เข้าไปยุ่ง",
-        feedback: "การเคารพพื้นที่ส่วนตัวเป็นเรื่องดี แต่คุณยังสามารถแสดงความห่วงใยอย่างเหมาะสมได้"
+        feedback: "การเคารพพื้นที่ส่วนตัวเป็นเรื่องดี แต่ยังสามารถแสดงความห่วงใยได้อย่างเหมาะสม"
       }
     ]
   },
@@ -25,15 +25,15 @@ const missions = {
     choices: [
       {
         text: "พูดเสียงดังขึ้นเพื่อให้ตัวเองได้พูด",
-        feedback: "คุณกำลังพยายามรักษาพื้นที่ในการสนทนา แต่การเพิ่มระดับเสียงอาจทำให้เกิดการแข่งขันกันพูด"
+        feedback: "คุณกำลังรักษาพื้นที่ในการสนทนา แต่การเพิ่มเสียงอาจทำให้เกิดการแข่งขันกันพูด"
       },
       {
         text: "พูดอย่างสุภาพว่า ขอพูดให้จบก่อนนะ",
-        feedback: "เป็นการสื่อสารอย่างตรงไปตรงมาและรักษาขอบเขตของตัวเอง โดยไม่จำเป็นต้องโจมตีอีกฝ่าย"
+        feedback: "เป็นการสื่อสารตรงไปตรงมาและรักษาขอบเขตของตัวเอง"
       },
       {
         text: "หยุดพูดและปล่อยให้เพื่อนพูดต่อ",
-        feedback: "ช่วยลดความขัดแย้งในระยะสั้น แต่ถ้าเกิดซ้ำ ๆ คุณอาจไม่ได้แสดงความต้องการของตัวเอง"
+        feedback: "ช่วยลดความขัดแย้งในระยะสั้น แต่หากเกิดซ้ำ คุณอาจไม่ได้แสดงความต้องการของตัวเอง"
       }
     ]
   },
@@ -44,15 +44,15 @@ const missions = {
     choices: [
       {
         text: "เชื่อเพื่อน เพราะเป็นคนที่บอกคุณก่อน",
-        feedback: "การได้รับข้อมูลก่อน ไม่ได้หมายความว่าข้อมูลนั้นถูกต้อง ควรตรวจสอบแหล่งที่มา"
+        feedback: "การได้รับข้อมูลก่อน ไม่ได้หมายความว่าข้อมูลนั้นถูกต้อง"
       },
       {
         text: "ตรวจสอบประกาศหรือสอบถามสำนักงานโดยตรง",
-        feedback: "เป็นวิธีที่น่าเชื่อถือ เพราะคุณกำลังตรวจสอบกับแหล่งข้อมูลที่เกี่ยวข้องโดยตรง"
+        feedback: "เป็นการตรวจสอบกับแหล่งข้อมูลที่เกี่ยวข้องโดยตรง จึงช่วยลดความเสี่ยงจากข้อมูลผิด"
       },
       {
         text: "ถามเพื่อนหลายคนแล้วเลือกข้อมูลที่คนส่วนใหญ่เห็นด้วย",
-        feedback: "การถามหลายคนช่วยให้เห็นข้อมูลเพิ่มขึ้น แต่เสียงส่วนใหญ่ไม่ได้รับประกันความถูกต้อง"
+        feedback: "การถามหลายคนช่วยเพิ่มข้อมูล แต่เสียงส่วนใหญ่ไม่ได้รับประกันความถูกต้อง"
       }
     ]
   },
@@ -63,29 +63,65 @@ const missions = {
     choices: [
       {
         text: "ทำงานที่ง่ายที่สุดก่อน",
-        feedback: "ช่วยสร้างความคืบหน้าได้เร็ว แต่ควรตรวจสอบด้วยว่างานนั้นสำคัญและเร่งด่วนแค่ไหน"
+        feedback: "ช่วยสร้างความคืบหน้าได้เร็ว แต่ควรพิจารณาความสำคัญและกำหนดส่งด้วย"
       },
       {
         text: "ประเมินกำหนดส่ง ความสำคัญ และเวลาที่ต้องใช้ของแต่ละงาน",
-        feedback: "เป็นการตัดสินใจโดยใช้ข้อมูลและข้อจำกัดจริง ช่วยให้จัดลำดับงานได้เหมาะสมขึ้น"
+        feedback: "เป็นการตัดสินใจโดยใช้ข้อมูลและข้อจำกัดจริง"
       },
       {
         text: "ทำทั้งสองอย่างสลับกันไปมา",
-        feedback: "อาจช่วยให้รู้สึกว่ากำลังทำทั้งสองงาน แต่การสลับงานบ่อยอาจทำให้เสียสมาธิ"
+        feedback: "อาจทำให้รู้สึกว่ากำลังคืบหน้าทั้งคู่ แต่การสลับงานบ่อยอาจลดสมาธิ"
       }
     ]
   }
 };
 
-let totalXP = 350;
+// PLAYER DATA
+const STORAGE_KEY = "lifeQuestPlayer";
+
+let player = JSON.parse(localStorage.getItem(STORAGE_KEY)) || {
+  xp: 350,
+  completedMissions: []
+};
+
+function savePlayer() {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(player));
+}
+
+function getLevel(xp) {
+  return Math.floor(xp / 100) + 1;
+}
+
+function updateDashboard() {
+  const level = getLevel(player.xp);
+  const xpInLevel = player.xp % 100;
+
+  const levelDisplay = document.querySelector(".player-card div:nth-child(1) h2");
+  const xpDisplay = document.querySelector(".player-card div:nth-child(2) h2");
+  const progressBar = document.querySelector(".progress-bar");
+
+  if (levelDisplay) {
+    levelDisplay.textContent = `LEVEL ${String(level).padStart(2, "0")}`;
+  }
+
+  if (xpDisplay) {
+    xpDisplay.textContent = `${player.xp} XP`;
+  }
+
+  if (progressBar) {
+    progressBar.style.width = `${xpInLevel}%`;
+  }
+}
 
 function startMission(category) {
   const mission = missions[category];
-
   if (!mission) return;
 
   const oldModal = document.getElementById("game-modal");
   if (oldModal) oldModal.remove();
+
+  const completed = player.completedMissions.includes(category);
 
   const modal = document.createElement("div");
   modal.id = "game-modal";
@@ -98,6 +134,7 @@ function startMission(category) {
       <p class="scenario">${mission.scenario}</p>
       <div id="choices"></div>
       <div id="feedback"></div>
+      ${completed ? '<p class="xp-earned">คุณผ่านภารกิจนี้แล้ว สามารถฝึกซ้ำได้ แต่จะไม่ได้ XP เพิ่ม</p>' : ''}
     </div>
   `;
 
@@ -111,7 +148,7 @@ function startMission(category) {
     button.textContent = `${index + 1}. ${choice.text}`;
 
     button.addEventListener("click", () => {
-      showFeedback(choice.feedback);
+      showFeedback(choice.feedback, category);
       choices.querySelectorAll("button").forEach(item => {
         item.disabled = true;
       });
@@ -121,25 +158,34 @@ function startMission(category) {
   });
 }
 
-function showFeedback(message) {
+function showFeedback(message, category) {
   const feedback = document.getElementById("feedback");
 
-  totalXP += 10;
+  let result = "";
+
+  if (!player.completedMissions.includes(category)) {
+    player.xp += 10;
+    player.completedMissions.push(category);
+    savePlayer();
+    updateDashboard();
+
+    result = '<p class="xp-earned">+10 XP ได้รับประสบการณ์แล้ว!</p>';
+  } else {
+    result = '<p class="xp-earned">ภารกิจนี้เคยรับ XP แล้ว</p>';
+  }
 
   feedback.innerHTML = `
     <h3>MISSION ANALYSIS</h3>
     <p>${message}</p>
-    <p class="xp-earned">+10 XP</p>
+    ${result}
+    <p>ระดับปัจจุบัน: LEVEL ${String(getLevel(player.xp)).padStart(2, "0")}</p>
     <button class="next-button" onclick="closeMission()">กลับหน้าหลัก</button>
   `;
-
-  const experience = document.querySelector(".player-card div:nth-child(2) h2");
-  if (experience) {
-    experience.textContent = `${totalXP} XP`;
-  }
 }
 
 function closeMission() {
   const modal = document.getElementById("game-modal");
   if (modal) modal.remove();
 }
+
+updateDashboard();
